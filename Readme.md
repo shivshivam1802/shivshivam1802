@@ -30,13 +30,9 @@ Welcome to my GitHub profile! I’m passionate about building practical projects
 ---
 
 ## 📌 Projects Highlights
-
-- **GAUR-MARKETING** – Marketing website using TypeScript  
-- **OSKAR** – Business/enterprise website project  
-- **Clarity** – UI-focused web project  
-- **Secure Student Exchange Record Management** – Academic security-based project  
-- **Maze Solver** – Logic-based JavaScript project  
-- **Assignment2 (Solidity)** – Smart contract implementation  
+ 
+- **Clarity** –is a VS Code extension for developing smart contracts on the Stacks blockchain using the Clarity programming language. 
+- **Secure Student Exchange Record Management** –This project is a complete scaffold to build a prototype for secure management and verification of international student exchange records using blockchain (on-chain hashes) + off-chain storage (IPFS).
 
 👉 Explore my repositories to see more of my work.
 
@@ -53,7 +49,6 @@ Welcome to my GitHub profile! I’m passionate about building practical projects
 
 ## 🤝 Looking For
 
-- Internship opportunities  
 - Entry-level developer roles  
 - Freelance WordPress projects  
 - Open-source collaboration  
