@@ -47,14 +47,6 @@ Welcome to my GitHub profile! I’m passionate about building practical projects
 
 ---
 
-## 🤝 Looking For
-
-- Entry-level developer roles  
-- Freelance WordPress projects  
-- Open-source collaboration  
-
----
-
 ## 📫 Connect With Me
 
 - 📧 Email: shivshivam747@gmail.com  
